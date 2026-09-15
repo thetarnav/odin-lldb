@@ -173,7 +173,7 @@ main :: proc () {
 
 	array_empty := [0]Foo{}
 	// (lldb) p array_empty
-	// (main::Foo[]) [0]{}
+	// (main::Foo[0]) [0]{}
 
 	dynamic_array := [dynamic]Foo{Foo{"Dynamic1", 1}, Foo{"Dynamic2", 2}}
 	// (lldb) p dynamic_array
